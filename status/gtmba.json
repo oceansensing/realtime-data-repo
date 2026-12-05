@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "product": "gtmba",
+ "title": "Tropical moored arrays (GTMBA)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T15:33:55Z",
+ "updated": "2026-12-04T23:51:06Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "gtmba.json": {
+   "bytes": 13491,
+   "sha256": "b450b32d2b1cab747b77f1ef2c6b2253267fb586c277f24eb70a8905dfc45acb"
+  }
+ },
+ "health": {
+  "gtmba": {
+   "root": "gtmba.json",
+   "servers": [
+    {
+     "name": "NOAA OSMC",
+     "state": "down",
+     "asked": 42,
+     "unanswered": 42,
+     "kept": 42,
+     "newest": "2026-12-04T22:40:00Z",
+     "failedRuns": 46
+    }
+   ]
+  }
+ }
+}
