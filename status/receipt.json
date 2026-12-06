@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "generated": "2026-12-06T16:50:34Z",
+ "mode": "full",
+ "fates": {
+  "assets": "fresh",
+  "buoys": "fresh",
+  "tides": "fresh",
+  "gtmba": "fresh",
+  "ooi": "fresh",
+  "ships": "fresh",
+  "sondes": "fresh",
+  "fields-oisst": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [
+  "fields-oisst: nearest frame is 88.8 h old, past its 72 h budget \u2014 upstream has nothing newer"
+ ],
+ "behind": [],
+ "tile_keys": {}
+}

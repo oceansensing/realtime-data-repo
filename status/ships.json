@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "product": "ships",
+ "title": "US academic research fleet",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-06T16:50:34Z",
+ "updated": "2026-12-04T23:51:06Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "ships.json": {
+   "bytes": 56401,
+   "sha256": "2550d6bab957661429545037dba30834318c920bbf56036f29f3fdcb052973a2"
+  }
+ },
+ "health": {
+  "ships": {
+   "root": "ships.json",
+   "servers": [
+    {
+     "name": "R2R vessel registry",
+     "state": "ok",
+     "asked": 0,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    },
+    {
+     "name": "NOAA OSMC",
+     "state": "down",
+     "asked": 10,
+     "unanswered": 10,
+     "kept": 10,
+     "newest": "2026-12-04T23:00:00Z",
+     "failedRuns": 121
+    }
+   ]
+  }
+ }
+}
