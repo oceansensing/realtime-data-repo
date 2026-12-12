@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "product": "tides",
+ "title": "CO-OPS tide gauges",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T20:50:46Z",
+ "updated": "2026-12-12T20:50:46Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "tides.json": {
+   "bytes": 147511,
+   "sha256": "3ec4c79562b14cd9e91d9fb11f04f28691c353285d1e285bae77a456751a19af"
+  }
+ },
+ "health": {
+  "tides": {
+   "root": "tides.json",
+   "servers": [
+    {
+     "name": "NOAA CO-OPS",
+     "state": "ok",
+     "asked": 281,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2026-12-12T20:42:00Z",
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

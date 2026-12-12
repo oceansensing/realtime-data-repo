@@ -1,0 +1,347 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-12T20:50:46Z",
+ "mode": "full",
+ "run": {
+  "id": "49024115114",
+  "url": "https://github.com/oceansensing/realtime-data-repo/actions/runs/49024115114"
+ },
+ "schedule": {
+  "crons": [
+   "3,23,43 * * * *"
+  ],
+  "longestGapHours": 0.33
+ },
+ "products": {
+  "assets": {
+   "title": "Storms, gliders, USVs and Argo floats",
+   "roots": [
+    "ocean-assets.json",
+    "asset-tracks.json",
+    "argo.json",
+    "wsp34.json",
+    "wsp50.json",
+    "wsp64.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T20:50:46Z",
+   "updated": "2026-12-12T20:50:46Z",
+   "hour": "2026-12-12T12:00:00Z",
+   "modelRun": null,
+   "source": "National Hurricane Center",
+   "hours": [
+    "2026-12-12T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 8.85,
+   "nearestOffsetHours": 8.85,
+   "health": {
+    "argo": {
+     "root": "argo.json",
+     "servers": [
+      {
+       "name": "Argo GDAC via Ifremer ERDDAP",
+       "state": "ok",
+       "asked": 4156,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T17:27:00Z",
+       "failedRuns": 0
+      }
+     ]
+    },
+    "glider": {
+     "root": "ocean-assets.json",
+     "servers": [
+      {
+       "name": "US IOOS Glider DAC",
+       "state": "ok",
+       "asked": 30,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T19:13:55Z",
+       "failedRuns": 0
+      },
+      {
+       "name": "NOC / BODC, UK",
+       "state": "ok",
+       "asked": 2,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T18:30:02Z",
+       "failedRuns": 0
+      },
+      {
+       "name": "Ocean Tracking Network, Canada",
+       "state": "down",
+       "asked": 0,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 28
+      },
+      {
+       "name": "Voice of the Ocean, Sweden",
+       "state": "ok",
+       "asked": 2,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-07T04:59:51Z",
+       "failedRuns": 0
+      }
+     ]
+    },
+    "usv": {
+     "root": "ocean-assets.json",
+     "servers": [
+      {
+       "name": "NOAA PMEL ERDDAP",
+       "state": "ok",
+       "asked": 5,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T19:00:00Z",
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "buoys": {
+   "title": "NDBC buoys and coastal stations",
+   "roots": [
+    "buoys.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T20:50:46Z",
+   "updated": "2026-12-12T20:50:46Z",
+   "hour": null,
+   "modelRun": null,
+   "source": null,
+   "hours": [],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": null,
+   "nearestOffsetHours": null,
+   "health": {
+    "buoys": {
+     "root": "buoys.json",
+     "servers": [
+      {
+       "name": "NOAA NDBC",
+       "state": "ok",
+       "asked": 532,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T20:45:00Z",
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "tides": {
+   "title": "CO-OPS tide gauges",
+   "roots": [
+    "tides.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T20:50:46Z",
+   "updated": "2026-12-12T20:50:46Z",
+   "hour": null,
+   "modelRun": null,
+   "source": null,
+   "hours": [],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": null,
+   "nearestOffsetHours": null,
+   "health": {
+    "tides": {
+     "root": "tides.json",
+     "servers": [
+      {
+       "name": "NOAA CO-OPS",
+       "state": "ok",
+       "asked": 281,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T20:42:00Z",
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "gtmba": {
+   "title": "Tropical moored arrays (GTMBA)",
+   "roots": [
+    "gtmba.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T20:50:46Z",
+   "updated": "2026-12-12T20:50:46Z",
+   "hour": null,
+   "modelRun": null,
+   "source": null,
+   "hours": [],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": null,
+   "nearestOffsetHours": null,
+   "health": {
+    "gtmba": {
+     "root": "gtmba.json",
+     "servers": [
+      {
+       "name": "NOAA OSMC",
+       "state": "ok",
+       "asked": 41,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T19:40:00Z",
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "ooi": {
+   "title": "NSF OOI moorings, profilers and cabled sites",
+   "roots": [
+    "ooi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T20:50:46Z",
+   "updated": "2026-12-12T20:50:46Z",
+   "hour": null,
+   "modelRun": null,
+   "source": null,
+   "hours": [],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": null,
+   "nearestOffsetHours": null,
+   "health": {
+    "ooi": {
+     "root": "ooi.json",
+     "servers": [
+      {
+       "name": "NSF OOI ERDDAP",
+       "state": "ok",
+       "asked": 21,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T12:09:00Z",
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "ships": {
+   "title": "US academic research fleet",
+   "roots": [
+    "ships.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T20:50:46Z",
+   "updated": "2026-12-12T20:50:46Z",
+   "hour": null,
+   "modelRun": null,
+   "source": null,
+   "hours": [],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": null,
+   "nearestOffsetHours": null,
+   "health": {
+    "ships": {
+     "root": "ships.json",
+     "servers": [
+      {
+       "name": "R2R vessel registry",
+       "state": "ok",
+       "asked": 0,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      },
+      {
+       "name": "NOAA OSMC",
+       "state": "ok",
+       "asked": 9,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T20:00:00Z",
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "sondes": {
+   "title": "Radiosondes aloft (SondeHub)",
+   "roots": [
+    "sondes.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T20:50:46Z",
+   "updated": "2026-12-12T20:50:46Z",
+   "hour": null,
+   "modelRun": null,
+   "source": null,
+   "hours": [],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": null,
+   "nearestOffsetHours": null,
+   "health": {
+    "sondes": {
+     "root": "sondes.json",
+     "servers": [
+      {
+       "name": "SondeHub",
+       "state": "ok",
+       "asked": 2,
+       "unanswered": 0,
+       "kept": 0,
+       "newest": "2026-12-12T20:42:45Z",
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "fields-oisst": {
+   "title": "NOAA OISST temperature, anomaly and ice",
+   "roots": [
+    "sst-oisst.json",
+    "ssta-oisst.json",
+    "sic-oisst.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T20:50:46Z",
+   "updated": "2026-12-12T17:51:00Z",
+   "hour": "2026-12-11T00:00:00Z",
+   "modelRun": null,
+   "source": "NOAA PSL OISST v2.1",
+   "hours": [
+    "2026-12-11T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 44.85,
+   "nearestOffsetHours": 44.85
+  }
+ }
+}

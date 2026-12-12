@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "product": "assets",
+ "title": "Storms, gliders, USVs and Argo floats",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T20:50:46Z",
+ "updated": "2026-12-12T20:50:46Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": null,
+ "source": "National Hurricane Center",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "argo.json": {
+   "bytes": 295844,
+   "sha256": "9620cb755860ba987c97888f3524fcb1cd36ba70854a787472418746064a0db9"
+  },
+  "asset-tracks.json": {
+   "bytes": 915025,
+   "sha256": "570ec79c3dfe72e28bc0b3e919048d4c3d62f7b59b0499c2e2e3857de55c773b"
+  },
+  "ocean-assets.json": {
+   "bytes": 77141,
+   "sha256": "74667123821f2c574dd1b0e0d2d6c811295f1af2af4e71219bb6b49f05644f74"
+  },
+  "wsp34.json": {
+   "bytes": 1011761,
+   "sha256": "51a78f60d5ace0d17ff14c6fd952af6d91fa209e553cc26a01d9fa516a147ce8"
+  },
+  "wsp50.json": {
+   "bytes": 1011761,
+   "sha256": "51a78f60d5ace0d17ff14c6fd952af6d91fa209e553cc26a01d9fa516a147ce8"
+  },
+  "wsp64.json": {
+   "bytes": 1011761,
+   "sha256": "51a78f60d5ace0d17ff14c6fd952af6d91fa209e553cc26a01d9fa516a147ce8"
+  }
+ },
+ "health": {
+  "argo": {
+   "root": "argo.json",
+   "servers": [
+    {
+     "name": "Argo GDAC via Ifremer ERDDAP",
+     "state": "ok",
+     "asked": 4156,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2026-12-12T17:27:00Z",
+     "failedRuns": 0
+    }
+   ]
+  },
+  "glider": {
+   "root": "ocean-assets.json",
+   "servers": [
+    {
+     "name": "US IOOS Glider DAC",
+     "state": "ok",
+     "asked": 30,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2026-12-12T19:13:55Z",
+     "failedRuns": 0
+    },
+    {
+     "name": "NOC / BODC, UK",
+     "state": "ok",
+     "asked": 2,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2026-12-12T18:30:02Z",
+     "failedRuns": 0
+    },
+    {
+     "name": "Ocean Tracking Network, Canada",
+     "state": "down",
+     "asked": 0,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 28
+    },
+    {
+     "name": "Voice of the Ocean, Sweden",
+     "state": "ok",
+     "asked": 2,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2026-12-07T04:59:51Z",
+     "failedRuns": 0
+    }
+   ]
+  },
+  "usv": {
+   "root": "ocean-assets.json",
+   "servers": [
+    {
+     "name": "NOAA PMEL ERDDAP",
+     "state": "ok",
+     "asked": 5,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2026-12-12T19:00:00Z",
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}
