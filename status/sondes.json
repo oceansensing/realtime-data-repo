@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "product": "sondes",
+ "title": "Radiosondes aloft (SondeHub)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T16:53:05Z",
+ "updated": "2026-12-19T16:53:05Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "sondes.json": {
+   "bytes": 819,
+   "sha256": "3a7a473733178bec895e7612ce6e4d6213cbe8eba58cb635315134edd9f7728e"
+  }
+ },
+ "health": {
+  "sondes": {
+   "root": "sondes.json",
+   "servers": [
+    {
+     "name": "SondeHub",
+     "state": "ok",
+     "asked": 2,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2026-12-19T16:52:04Z",
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

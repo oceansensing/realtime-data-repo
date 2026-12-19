@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "product": "fields-oisst",
+ "title": "NOAA OISST temperature, anomaly and ice",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T16:53:05Z",
+ "updated": "2026-12-18T17:48:54Z",
+ "hour": "2026-12-17T00:00:00Z",
+ "modelRun": null,
+ "source": "NOAA PSL OISST v2.1",
+ "hours": [
+  "2026-12-17T00:00:00Z"
+ ],
+ "files": {
+  "sic-oisst.json": {
+   "bytes": 4768454,
+   "sha256": "c2b2f0541cda12aff1a990eae48cacb382c5b0fcd4ad778a4f2ecaf94c90776d"
+  },
+  "sst-oisst.json": {
+   "bytes": 4759771,
+   "sha256": "c988743c7c61f4c22dd4412c987332013e36ac4d2deda9f76f4849d2e71bf2b4"
+  },
+  "ssta-oisst.json": {
+   "bytes": 4375651,
+   "sha256": "b91cc149e691bdab96104cb68a276d637c8db7f7287c9d507722459da0e312cf"
+  }
+ }
+}

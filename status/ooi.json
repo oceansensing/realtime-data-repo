@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "product": "ooi",
+ "title": "NSF OOI moorings, profilers and cabled sites",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T16:53:05Z",
+ "updated": "2026-12-19T16:53:05Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "ooi.json": {
+   "bytes": 9311,
+   "sha256": "6965ca918652b5844750f6d573d25190881a7c0a37430f10ece4d5ec48b410f7"
+  }
+ },
+ "health": {
+  "ooi": {
+   "root": "ooi.json",
+   "servers": [
+    {
+     "name": "NSF OOI ERDDAP",
+     "state": "ok",
+     "asked": 20,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2026-12-19T08:05:00Z",
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}
