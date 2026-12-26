@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "product": "cpc-outlook",
+ "title": "U.S. Hazards Outlook",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:51:05Z",
+ "began": "2026-12-26T18:46:29Z",
+ "updated": "2026-12-25T21:29:43Z",
+ "hour": "2026-12-25T21:06:07Z",
+ "modelRun": null,
+ "source": "NOAA/NWS Climate Prediction Center and Weather Prediction Center",
+ "hours": [
+  "2026-12-25T21:06:07Z"
+ ],
+ "files": {
+  "cpc-outlook.json": {
+   "bytes": 145343,
+   "sha256": "6403475846a50dc41d9efc9531e5d6bc65d049a4c4f3b1bc197f746805ec1f47"
+  }
+ },
+ "health": {
+  "cpc-outlook": {
+   "root": "cpc-outlook.json",
+   "servers": [
+    {
+     "name": "WPC",
+     "state": "ok",
+     "asked": 0,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    },
+    {
+     "name": "CPC",
+     "state": "ok",
+     "asked": 0,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

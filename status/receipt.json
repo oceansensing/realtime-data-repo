@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T18:51:05Z",
+ "mode": "full",
+ "fates": {
+  "assets": "fresh",
+  "buoys": "fresh",
+  "tides": "fresh",
+  "gtmba": "fresh",
+  "ooi": "fresh",
+  "ships": "fresh",
+  "sondes": "fresh",
+  "fields-oisst": "held",
+  "wpc-chart": "fresh",
+  "cpc-outlook": "fresh",
+  "wpc-surface": "fresh"
+ },
+ "reasons": {
+  "fields-oisst": "step fields: upstream failed \u2014 ! psl.noaa.gov did not answer: probe budget of 150s spent before https://psl.noaa.gov/thredds/dodsC/D \u2014 not read: sst-oisst, ssta-oisst, sic-oisst; every product holds at its published hour"
+ },
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [
+  "fields-oisst: nearest frame is 114.9 h old, past its 72 h budget \u2014 upstream failed to serve newer data (step fields: upstream failed \u2014 ! psl.noaa.gov did not answer: probe budget of 150s spent before https://psl.noaa.gov/thredds/dodsC/D \u2014 not read: sst-oisst, ssta-oisst, sic-oisst; every product holds at its published hour)"
+ ],
+ "behind": [],
+ "tile_keys": {}
+}

@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "wpc-chart",
+ "title": "WPC national forecast chart",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:51:05Z",
+ "began": "2026-12-26T18:46:29Z",
+ "updated": "2026-12-26T15:31:10Z",
+ "hour": "2026-12-26T15:12:45Z",
+ "modelRun": null,
+ "source": "NOAA/NWS Weather Prediction Center",
+ "hours": [
+  "2026-12-26T15:12:45Z"
+ ],
+ "files": {
+  "wpc-chart.json": {
+   "bytes": 114641,
+   "sha256": "14282dfbe6ea158f233737f6f56899ec7ecd0eb03b04f6e7527b65441a87112e"
+  }
+ }
+}
