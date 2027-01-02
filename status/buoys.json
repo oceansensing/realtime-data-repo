@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "product": "buoys",
+ "title": "NDBC buoys and coastal stations",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T17:31:02Z",
+ "began": "2027-01-02T17:25:59Z",
+ "updated": "2027-01-02T17:31:02Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "buoys.json": {
+   "bytes": 120946,
+   "sha256": "56e1ce349bca8d22ee3db52096e919207e7647a6f038546a3feb51b1e4344642"
+  }
+ },
+ "health": {
+  "buoys": {
+   "root": "buoys.json",
+   "servers": [
+    {
+     "name": "NOAA NDBC",
+     "state": "ok",
+     "asked": 522,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2027-01-02T17:30:00Z",
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

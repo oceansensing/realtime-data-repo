@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T17:31:02Z",
+ "mode": "full",
+ "fates": {
+  "assets": "fresh",
+  "buoys": "fresh",
+  "tides": "fresh",
+  "gtmba": "fresh",
+  "ooi": "fresh",
+  "ships": "fresh",
+  "sondes": "fresh",
+  "fields-oisst": "held",
+  "wpc-chart": "fresh",
+  "wpc-ero": "fresh",
+  "cpc-outlook": "fresh",
+  "wpc-surface": "fresh",
+  "wpc-surface-past": "fresh",
+  "buoys-past": "fresh",
+  "tides-past": "fresh",
+  "gtmba-past": "fresh",
+  "argo-past": "fresh"
+ },
+ "reasons": {
+  "fields-oisst": "step fields: upstream failed \u2014 ! www.ncei.noaa.gov did not answer: probe budget of 150s spent before https://www.ncei.noaa.gov/thredds/ca \u2014 not read: sst-oisst, ssta-oisst, sic-oisst; every product holds at its published hour"
+ },
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

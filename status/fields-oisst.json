@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "fields-oisst",
+ "title": "NOAA OISST temperature, anomaly and ice",
+ "fate": "held",
+ "reason": "step fields: upstream failed \u2014 ! www.ncei.noaa.gov did not answer: probe budget of 150s spent before https://www.ncei.noaa.gov/thredds/ca \u2014 not read: sst-oisst, ssta-oisst, sic-oisst; every product holds at its published hour",
+ "checked": "2027-01-02T02:50:07Z",
+ "began": "2027-01-02T02:46:06Z",
+ "updated": "2027-01-02T00:33:59Z",
+ "hour": "2026-12-31T00:00:00Z",
+ "modelRun": null,
+ "source": "NOAA PSL OISST v2.1",
+ "hours": [
+  "2026-12-31T00:00:00Z"
+ ],
+ "files": {
+  "sic-oisst.json": {
+   "bytes": 4776348,
+   "sha256": "0f18b9d093a704e27b2ab5d8b6d39d297e0332d41ce01324c80de79a58e3c65d"
+  },
+  "sst-oisst.json": {
+   "bytes": 4752865,
+   "sha256": "295d2f9e059ff0bd123c4e671b8500af58216caf0c3e29de59b514cbbb844763"
+  },
+  "ssta-oisst.json": {
+   "bytes": 4377534,
+   "sha256": "4477f04270117e89407c9c13e5e3187db8d574e6ec3927a05b168eeb9e1c9f6f"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "product": "gtmba-past",
+ "title": "Tropical moored arrays (GTMBA), the past week",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T17:31:02Z",
+ "began": "2027-01-02T17:26:01Z",
+ "updated": "2027-01-02T17:31:02Z",
+ "hour": "2027-01-02T15:30:00Z",
+ "modelRun": null,
+ "source": "NOAA PMEL GTMBA",
+ "hours": [
+  "2027-01-02T15:30:00Z"
+ ],
+ "files": {
+  "gtmba-past.2026-12-30.json": {
+   "bytes": 9978
+  },
+  "gtmba-past.2026-12-31.json": {
+   "bytes": 18415
+  },
+  "gtmba-past.2027-01-01.json": {
+   "bytes": 17704
+  },
+  "gtmba-past.2027-01-02.json": {
+   "bytes": 12125
+  },
+  "gtmba-past.json": {
+   "bytes": 845,
+   "sha256": "b0bef558616320aab1ae196ebce77765bdad62817d9532ed9650a144079f9b8c"
+  }
+ }
+}

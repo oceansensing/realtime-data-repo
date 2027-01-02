@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "product": "wpc-surface",
+ "title": "WPC surface analysis",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T17:31:02Z",
+ "began": "2027-01-02T17:26:01Z",
+ "updated": "2027-01-02T16:51:24Z",
+ "hour": "2027-01-02T15:00:00Z",
+ "modelRun": null,
+ "source": "NOAA/NWS Weather Prediction Center",
+ "hours": [
+  "2027-01-02T15:00:00Z"
+ ],
+ "files": {
+  "wpc-surface.json": {
+   "bytes": 796484,
+   "sha256": "c5a1b77b383418063c2707e05eec8f91d346d0159d17444b9684327fa0ef19a0"
+  }
+ },
+ "health": {
+  "wpc-surface": {
+   "root": "wpc-surface.json",
+   "servers": [
+    {
+     "name": "WPC",
+     "state": "ok",
+     "asked": 0,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

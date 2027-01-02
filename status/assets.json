@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "product": "assets",
+ "title": "Storms, gliders, USVs and Argo floats",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T17:31:02Z",
+ "began": "2027-01-02T17:25:59Z",
+ "updated": "2027-01-02T17:31:02Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": null,
+ "source": "National Hurricane Center",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "argo.json": {
+   "bytes": 293675,
+   "sha256": "d49145b9f5b1459938bf1a92f18d8989f05ace5625ac3f40f2dcd1abdc7fa896"
+  },
+  "asset-tracks.json": {
+   "bytes": 601392,
+   "sha256": "e1c6577a18af30c2f87b225e3315d00d776d842f671590ecdf1a71b0e1570348"
+  },
+  "ocean-assets.json": {
+   "bytes": 59493,
+   "sha256": "df770a826b36987f77e188e07ce3bfc18bef7e43a0739ba1a37c8511d95431fe"
+  },
+  "wsp34.json": {
+   "bytes": 1011761,
+   "sha256": "67a26fe8d5dda848298bca8abf5789dbae2d81f5bda352ed3dfa7ef56f738ee9"
+  },
+  "wsp50.json": {
+   "bytes": 1011761,
+   "sha256": "67a26fe8d5dda848298bca8abf5789dbae2d81f5bda352ed3dfa7ef56f738ee9"
+  },
+  "wsp64.json": {
+   "bytes": 1011761,
+   "sha256": "67a26fe8d5dda848298bca8abf5789dbae2d81f5bda352ed3dfa7ef56f738ee9"
+  }
+ },
+ "health": {
+  "argo": {
+   "root": "argo.json",
+   "servers": [
+    {
+     "name": "Argo GDAC via Ifremer ERDDAP",
+     "state": "ok",
+     "asked": 4126,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2027-01-02T15:31:00Z",
+     "failedRuns": 0
+    }
+   ]
+  },
+  "glider": {
+   "root": "ocean-assets.json",
+   "servers": [
+    {
+     "name": "US IOOS Glider DAC",
+     "state": "ok",
+     "asked": 19,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2027-01-02T14:38:40Z",
+     "failedRuns": 0
+    },
+    {
+     "name": "NOC / BODC, UK",
+     "state": "ok",
+     "asked": 2,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2027-01-02T16:00:01Z",
+     "failedRuns": 0
+    },
+    {
+     "name": "Ocean Tracking Network, Canada",
+     "state": "ok",
+     "asked": 0,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    },
+    {
+     "name": "Voice of the Ocean, Sweden",
+     "state": "ok",
+     "asked": 0,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  },
+  "storms": {
+   "root": "ocean-assets.json",
+   "servers": [
+    {
+     "name": "National Hurricane Center",
+     "state": "ok",
+     "asked": 0,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    },
+    {
+     "name": "Joint Typhoon Warning Center",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2027-01-02T12:00:00Z",
+     "failedRuns": 0
+    },
+    {
+     "name": "Japan Meteorological Agency",
+     "state": "ok",
+     "asked": 0,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  },
+  "usv": {
+   "root": "ocean-assets.json",
+   "servers": [
+    {
+     "name": "NOAA PMEL ERDDAP",
+     "state": "ok",
+     "asked": 4,
+     "unanswered": 0,
+     "kept": 0,
+     "newest": "2027-01-01T23:00:00Z",
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

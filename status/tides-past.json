@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "product": "tides-past",
+ "title": "CO-OPS tide gauges, the past week",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T17:31:02Z",
+ "began": "2027-01-02T17:26:01Z",
+ "updated": "2027-01-02T17:31:02Z",
+ "hour": "2027-01-02T17:06:00Z",
+ "modelRun": null,
+ "source": "NOAA CO-OPS",
+ "hours": [
+  "2027-01-02T17:06:00Z"
+ ],
+ "files": {
+  "tides-past.2026-12-30.json": {
+   "bytes": 95412
+  },
+  "tides-past.2026-12-31.json": {
+   "bytes": 230144
+  },
+  "tides-past.2027-01-01.json": {
+   "bytes": 229238
+  },
+  "tides-past.2027-01-02.json": {
+   "bytes": 173572
+  },
+  "tides-past.json": {
+   "bytes": 766,
+   "sha256": "4514c76340fc7660ba5db892977244c4f4885b1a1aaba5570fc617a028a005fa"
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "product": "wpc-surface-past",
+ "title": "WPC surface analysis, the past week",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T17:31:02Z",
+ "began": "2027-01-02T17:26:01Z",
+ "updated": "2027-01-02T16:51:24Z",
+ "hour": "2027-01-02T15:00:00Z",
+ "modelRun": null,
+ "source": "NOAA/NWS Weather Prediction Center",
+ "hours": [
+  "2027-01-02T15:00:00Z"
+ ],
+ "files": {
+  "wpc-surface-past.2026-12-26.json": {
+   "bytes": 282069
+  },
+  "wpc-surface-past.2026-12-27.json": {
+   "bytes": 739422
+  },
+  "wpc-surface-past.2026-12-28.json": {
+   "bytes": 751896
+  },
+  "wpc-surface-past.2026-12-29.json": {
+   "bytes": 749245
+  },
+  "wpc-surface-past.2026-12-30.json": {
+   "bytes": 740434
+  },
+  "wpc-surface-past.2026-12-31.json": {
+   "bytes": 744203
+  },
+  "wpc-surface-past.2027-01-01.json": {
+   "bytes": 715481
+  },
+  "wpc-surface-past.2027-01-02.json": {
+   "bytes": 529363
+  },
+  "wpc-surface-past.json": {
+   "bytes": 3368,
+   "sha256": "4147446b3d9584f11ead20a6c2a5e0125dba98bb1bbc72a4948b53214383b1fa"
+  }
+ }
+}

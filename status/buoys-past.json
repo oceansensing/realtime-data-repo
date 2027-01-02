@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "product": "buoys-past",
+ "title": "NDBC buoys and coastal stations, the past week",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T17:31:02Z",
+ "began": "2027-01-02T17:26:01Z",
+ "updated": "2027-01-02T17:31:02Z",
+ "hour": "2027-01-02T17:00:00Z",
+ "modelRun": null,
+ "source": "NOAA NDBC",
+ "hours": [
+  "2027-01-02T17:00:00Z"
+ ],
+ "files": {
+  "buoys-past.2026-12-30.json": {
+   "bytes": 263464
+  },
+  "buoys-past.2026-12-31.json": {
+   "bytes": 683840
+  },
+  "buoys-past.2027-01-01.json": {
+   "bytes": 678763
+  },
+  "buoys-past.2027-01-02.json": {
+   "bytes": 509695
+  },
+  "buoys-past.json": {
+   "bytes": 1058,
+   "sha256": "ea03cb692662fe34d9b2201edd5f7d3e3c7434f8062f53c7a1037e0f8d3230d3"
+  }
+ }
+}
